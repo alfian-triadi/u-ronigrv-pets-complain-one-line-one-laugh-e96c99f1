@@ -16,7 +16,8 @@
 //   floor" carry the whole scene in one sentence.
 // - Originality: the jealousy angle (smelling of another cat) plus the
 //   knocked-over glass is a fresh combination, not the clichéd "feed me"
-//   or "clean my litter box" complaint.
+//   or "clean my litter box" complaint. The "ME" in capitals is the cat
+//   talking back — the emphasis is the joke landing in the cat's voice.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
